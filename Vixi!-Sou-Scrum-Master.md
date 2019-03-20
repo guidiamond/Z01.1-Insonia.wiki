@@ -20,6 +20,8 @@ Você é o mediador (Scrum Master) do projeto e não sabe por onde começar? A s
 
 8. Na entrega do projeto, todos os issues devem ter sido resolvidos (e arquivados). Todos as tarefas devem ser movidas para `done` no projects.
 
-9. Criar uma tag no git para marcar o commit que tudo funciona: `git tag Projeto-C` + `git push`
+**Com o projeto finalizado:**
+
+9. Criar uma tag no git para marcar o commit que tudo funciona, exemplo: `git tag Projeto-C` + `git push --tag`
 
 9. Preencher formulário de relato (irá receber por e-mail)

@@ -1,4 +1,4 @@
-**Entrega : Sexta - 15/3/2019**
+**Entrega : Sexta - 19/04/2019**
 
 **Você é `Scrum Master` e não sabe por onde começar? De uma olhada nessas dicas: [Vixi! Sou Scrum Master](Vixi!-Sou-Scrum-Master)**
 
@@ -165,6 +165,7 @@ Cada integrante do grupo irá receber duas notas: uma referente ao desenvolvimen
 |          | - Possui a forma de onda de todos os módulos (.png).                                                 |
 |          |                                                                                                      |
 | B        | - Compila no Quartus a ULA do grupo e fez um vídeo demonstrando o seu funcionamento (FPGA). |      
+|          |   O vídeo pode estar no git (se for pequeno) ou hospedado em algum site    |
 | | |
 | A        | - Modifica a ULA incluindo uma instrução a mais (exe: shift left/right)            |
 
@@ -174,6 +175,3 @@ As rubricas a serem seguidas serão comuns a todos os projeto e está descrito n
 
  - [Rubricas Scrum e Desenvolvedor](Rubricas.md)
 
-## Rubrica A
-
-[TODO] Detalhar!

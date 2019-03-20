@@ -31,10 +31,18 @@
 - [Laboratório 9](D-ULA-Lab-1)
 - [Projeto](D-ULA-Projeto)
 
+### D - ULA
+
+- [Descrição](E-Sequencial)
+- [Laboratório 10](E-Sequencial-Lab-1)
+- [Projeto](E-Sequencial-Projeto)
+
+
 ## Utilidade
 
 - [Vixi! Sou Scrum Master](Vixi!-Sou-Scrum-Master)
 - [Dicas git](Dicas-GIT)
+- [Vídeo Aulas](Video-Aulas)
 - [CPU](CPU)
 - [Resumo Assembly](AssemblyZ1)
 - [Instruction Set](InstructionSet)
