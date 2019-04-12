@@ -39,7 +39,6 @@ end process;
 A ideia por traz desse processo seria que o sinal Q receba o sinal A e B sempre que algum dos dois sofram alguma alteração, porém essa implementação não irá funcionar já que B não faz parte da lista de sensibilidade e se B mudar de valor o processo não será chamado, o sinal Q só será atualizado quando A mudar de valor.
 
 
-
 :computer: Reescreva na lousa o módulo anterior para corrigindo esse problema
 
 ```diff

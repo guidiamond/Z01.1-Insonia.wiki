@@ -1,13 +1,12 @@
+**Entrega 26/3**
 
-- Entrega 18/9
+**Você é `Scrum Master` e não sabe por onde começar? De uma olhada nessas dicas: [Vixi! Sou Scrum Master](Vixi!-Sou-Scrum-Master)**
 
 Neste projeto você terá que desenvolver os componentes de memória que serão utilizados no computador Z01.
 
 ![ULA](figs/E-LogSeq/sistema-seq.png)
 
 # Instruções 
-
-## Entendendo a Organização do Projeto
 
 A pasta do projeto `E-LogicaSequencial` no repositório Z01, possui a seguinte estrutura:
 
@@ -43,18 +42,25 @@ O mesmo irá compilar os arquivos `src/rtl/*.vhd` e executar os testes unitário
 # Projeto
 
 - Deve-se gerar uma imagem com a forma de onda desses módulos.
-- Deve-se gerar um RTL para cada módulo do preto ([`E-LogicaSequencial-Lab-1`](E-Sequencial-Lab-1))
+- Deve-se gerar um RTL para cada módulo do projeto ([`E-LogicaSequencial-Lab-1`](E-Sequencial-Lab-1))
 - Note que é possível reaproveitar, via `port map`, os módulos dos projetos anteriores. Para isso basta declarar o componente e usar o módulo.
+
 
 ## Módulos 
 
-Esses arquivos estão localizados em  `E-LogicaSequencial/src/rtl/`
+Esses arquivos estão localizados em  `E-LogicaSequencial/src/rtl/` e detalhados no [**Capítulo 3 - The Elements of Computing Systems**](https://docs.wixstatic.com/ugd/44046b_862828b3a3464a809cda6f44d9ad2ec9.pdf)
 
-> O FlipFlopD.vhd é um bloco elementar e sua implementação é criada no laboratório do projeto.
+---------------------------
+
+- Flip Flop
+   - **Arquivo**: `FlipFlopD.vhd`
+   - **Dependência**:
+ 
+É é um bloco elementar e sua implementação é criada no [laboratório do projeto](E-Sequencial-Lab-1).
 
 ![FlipFlop D](figs/E-LogSeq/ffd.png)
 
-Deve-se implementar os seguintes circuitos sequenciais :
+---------------------------
 
 - Binary Digit
     - **Arquivo**: `BinaryDigit.vhd`
@@ -97,7 +103,7 @@ Deve-se implementar os seguintes circuitos sequenciais :
 
 - Program Counter
     - **Arquivo**   : `PC.vhd`
-    - **Dependência** : `inc16`
+    - **Dependência** : `inc16`, `mux16`, `reg16`
     - **Descrição** : O program counter será o nosso endereçador de memória da CPU, ele será responsável por apontar para a próxima instrução a ser executada. Como normalmente um código segue um fluxo sequencial (uma linha na sequência da outra) o PC possui a habilidade de se auto incrementar a cada clock (apontando assim para  a próxima instrução), mas ele tem que suportar **condições** (if, while, ...) rompendo com esse fluxo contínuo.
  
 Sua lógica é descrita no pseudo código a seguir:
@@ -183,6 +189,11 @@ Cada integrante do grupo irá receber duas notas: uma referente ao desenvolvimen
 |          | - Possui a forma de onda e rtl de todos os módulos (.png)                                |
 |          |                                                                                          |
 | B        | - Usou sempre que possível outros módulos para criar um novo (hierarquia)                |
-|          | - Exemplo: usou o inc16, mux16 e reg8 para criar PC                                      |
+|          | - Exemplo: usou o `inc16`, `mux16` e `reg16` para criar PC                                      |
 |          |                                                                                          |
 | A        | - Gravou e testou a memória RAM8 na FPGA. (gravou um vídeo para mostrar o funcionamento) |
+
+
+## Desenvolvedor e Scrum Master
+
+- [Rubricas Scrum e Desenvolvedor](Rubricas.md).

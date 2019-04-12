@@ -29,8 +29,8 @@ Nessa etapa estamos interessados em adicionar mais um script de teste ao Travis 
 
 ```diff
 script:
- - python Projetos/src/C-LogicaCombinacional/testeLogicaCombinacional.py
-+- python Projetos/src/D-UnidadeLogicaAritmetica/testeULA.py
+ - python Projetos/C-LogicaCombinacional/testeLogicaCombinacional.py
++- python Projetos/D-UnidadeLogicaAritmetica/testeULA.py
 ```
 
 Agora, toda vez que o repositório remoto (`origin`) sofrer alguma variação, o Travis irá executar os dois scripts de teste (projeto C e projeto D).
