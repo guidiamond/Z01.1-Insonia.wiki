@@ -188,8 +188,8 @@ Adicione ao final do `bashrc` as seguintes linhas:
 +export PATH=$PATH:${ALTERAPATH}/modelsim_ase/linuxaloem/
 +export VUNIT_MODELSIM_PATH=${ALTERAPATH}/modelsim_ase/linuxaloem/
 +export VUNIT_SIMULATOR=modelsim
-+export LD_LIBRARY_PATH=${ALTERAPATH}/modelsim_ase/lib32
 +export GOOGLE_APPLICATION_CREDENTIALS=/home/borg/.local/share/elementos.json
++export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/opt/ros/melodic/lib/parrot_arsdk/:${ALTERAPATH}/modelsim_ase/lib32
 ```
 
 Se você alterou o caminho de instalação na etapa do `Quartus`, deve modificar a primeira linha inserindo o caminho da instalação.

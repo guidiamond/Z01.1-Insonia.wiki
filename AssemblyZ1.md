@@ -43,10 +43,10 @@ leaw $15, %A
 
 > **movw** im\*/reg/mem, reg/mem {, reg/mem, reg/mem}
 
-**\*(o imediato pode utilizar somente os valores: 1, 0 ou -1)**
+**(im aceita apenas os valores: 1, 0 ou -1)**
 
 **Descrição:** A instrução *mov,* copia o valor da primeira posição para
-a segunda posição (terceira e quarta opcional)\*\*.
+a segunda posição (terceira e quarta opcional).
 
 **(caso sejam utilizadas, serão destinos adicionais para o valor da
 primeira posição).**
@@ -62,7 +62,7 @@ movw (%A), %S
 
 **addw** reg/mem, reg/mem/im\*, reg/mem {, reg/mem, reg/mem}
 
-**Descrição:** instrução rsub, soma o primeiro valor ao segundo
+**Descrição:** instrução add, soma o primeiro valor ao segundo
 valor e armazena o resultado no terceiro parâmetro (quarto e quinto
 opcional).
 
@@ -145,7 +145,7 @@ decw %A
 
 ---------------------------------------
 
-#### NOT -- Negação por Complemento de Um
+#### NOT - Negação por Complemento de Um
 
 > notw reg/mem
 
@@ -160,7 +160,7 @@ notw %D
 
 ---------------------------------------
 
-#### NEG -- Negação por Complemento de dois
+#### NEG - Negação por Complemento de dois
 
 > negw reg/mem
 
@@ -175,13 +175,13 @@ um valor de x é modificado para -x.
 
 ---------------------------------------
 
-#### AND -- Operador E (and)
+#### AND - Operador E (and)
 
 > andw reg/mem, rem/mem
 
 **Descrição:** A instrução *and* executa o operador lógico E (and).
 
-**Exemplo : *D = A&D*
+**Exemplo :** *D = A&D*
 
 ```nasm
 andw %A, %D, %D
@@ -189,7 +189,7 @@ andw %A, %D, %D
 
 ---------------------------------------
 
-#### OR -- Operador OU (or)
+#### OR - Operador OU (or)
 
 orw reg/mem, rem/mem
 
@@ -203,7 +203,7 @@ orw (%A), %D, %D
 
 ---------------------------------------
 
-#### JMP -- Jump
+#### JMP - Jump
 
 > jmp
 
@@ -216,7 +216,7 @@ jmp
 
 ---------------------------------------
 
-#### JE -- Desvia Execução se Igual a Zero
+#### JE - Desvia Execução se Igual a Zero
 
 > je reg
 
@@ -230,7 +230,7 @@ je %S
 
 ---------------------------------------
 
-#### JNE -- Desvia Execução se Diferente de Zero
+#### JNE - Desvia Execução se Diferente de Zero
 
 Jne reg
 
@@ -244,7 +244,7 @@ jne %D
 
 ---------------------------------------
 
-#### JG -- Desvia Execução se Maior que Zero**
+#### JG - Desvia Execução se Maior que Zero
 
 jg reg
 
@@ -258,7 +258,7 @@ jg %s
 
 ---------------------------------------
 
-#### JGE -- Desvia Execução se Maior Igual a Zero
+#### JGE - Desvia Execução se Maior Igual a Zero
 
 > jge reg
 
@@ -272,7 +272,7 @@ jge %S
 
 ---------------------------------------
 
-#### JL -- Desvia Execução se Menor que Zero
+#### JL - Desvia Execução se Menor que Zero
 
 > jl reg
 
@@ -286,7 +286,7 @@ jl %S
 
 ---------------------------------------
 
-#### JLE -- Desvia Execução se Menor Igual a Zero
+#### JLE - Desvia Execução se Menor Igual a Zero
 
 > jle reg
 
@@ -300,7 +300,7 @@ jle %D
 
 ---------------------------------------
 
-#### NOP -- Não faz nada (No Operation)
+#### NOP - Não faz nada (No Operation)
 
 > nop
 
@@ -393,17 +393,9 @@ mem: memória, ou seja (%A).
     -   incw (%A);
     -   subw (%A),%D,(%A).
 
-**Observação: **
+**Observação:**
 
 A linguagem Assembly apresentada é especifica para o processador
 produzido no curso. Embora muito similar a outras usadas em produtos de
 mercado, as instruções possuem limitações inerentes a cada hardware.
-
-**CPU**
-
-A CPU proposta para o desenvolvimento do computador possui a arquitetura
-ilustrada a seguir.
-
-![](media/image1.png){width="6.294444444444444in"
-height="4.090277777777778in"}
 

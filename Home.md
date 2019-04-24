@@ -1,16 +1,32 @@
 ![](https://github.com/Insper/Z01.1/blob/master/icon-elementos.png)
 
-> Desenvolvendo um computador do **ZERO!**
+> Desenvolvendo um computador do **ZERO!** 
 
 # Aulas 
+
+
+-------------
+
+#### Aula -  12 CPU
+
+| Sala                                                                                               | Sala                       | Casa    | Vídeo aula                                                  |
+|----------------------------------------------------------------------------------------------------|----------------------------|---------|-------------------------------------------------------------|
+| [**Slides**](https://github.com/Insper/Z01.1/blob/master/Aulas/10-Assembly/10-Slides-Assembly.pdf) | [Handout](G-CPU-Lab-1.pdf) | ~Lista~ | [**Conteúdo**](https://www.youtube.com/watch?v=_MhpD0Geqlk) |
+|                                                                                                    |                            |         | [**Conteúdo**](https://www.youtube.com/watch?v=eEXI72tztws) |
+
+- **Leitura Capítulo 4 - The Elements of Computing Systems**
+    - https://docs.wixstatic.com/ugd/44046b_7ef1c00a714c46768f08c459a6cab45a.pdf
+
+-**Leitura Capítulo 5 - The Elements of Computing Systems**
+    - https://docs.wixstatic.com/ugd/44046b_b2cad2eea33847869b86c541683551a7.pdf
 
 -------------
 
 #### Aula -  11 Assembly Jump
 
-| Sala | Sala | Casa | Vídeo aula |
-|---	|---	|---	|---	|
-| [**Slides**](https://github.com/Insper/Z01.1/blob/master/Aulas/11-AssemblyJump/11-Slide-Assembly.pdf) |  ~Handout~	|   ~Lista~ |  ~Conteúdo~ |
+| Sala                                                                                                  | Sala      | Casa    | Vídeo aula |
+|-------------------------------------------------------------------------------------------------------|-----------|---------|------------|
+| [**Slides**](https://github.com/Insper/Z01.1/blob/master/Aulas/11-AssemblyJump/11-Slide-Assembly.pdf) | ~Handout~ | ~Lista~ | ~Conteúdo~ |
 
 - **Leitura Capítulo 7 - The Elements of Computing Systems**
     - https://docs.wixstatic.com/ugd/44046b_f0eaab042ba042dcb58f3e08b46bb4d7.pdf
@@ -19,9 +35,9 @@
 
 #### Aula -  10 Assembly
 
-| Sala | Sala | Casa | Vídeo aula |
-|---	|---	|---	|---	|
-| [**Slides**](https://github.com/Insper/Z01.1/blob/master/Aulas/10-Assembly/10-Slides-Assembly.pdf) |  ~Handout~	|   ~Lista~ |  [**Conteúdo**](https://www.youtube.com/watch?v=xABQNUe3hG0) |
+| Sala                                                                                               | Sala      | Casa    | Vídeo aula                                                  |
+|----------------------------------------------------------------------------------------------------|-----------|---------|-------------------------------------------------------------|
+| [**Slides**](https://github.com/Insper/Z01.1/blob/master/Aulas/10-Assembly/10-Slides-Assembly.pdf) | ~Handout~ | ~Lista~ | [**Conteúdo**](https://www.youtube.com/watch?v=xABQNUe3hG0) |
 
 - **Leitura Capítulo 7 - The Elements of Computing Systems**
     - https://docs.wixstatic.com/ugd/44046b_f0eaab042ba042dcb58f3e08b46bb4d7.pdf

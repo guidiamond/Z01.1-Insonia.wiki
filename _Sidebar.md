@@ -5,6 +5,11 @@
 
 ## Projetos
 
+### G - CPU
+- [Descrição](G-CPU)
+- [Laboratório 14](G-CPU-Lab-1.pdf)
+- [Projeto](G-CPU-Projeto)
+
 ### F - Assembly
 - [Descrição](F-Assembly)
 - [Laboratório 11](F-Assembly-Lab-1)
@@ -51,7 +56,6 @@
 - [Z01.1 Cheat Sheet](Z01.1-Cheat-Sheet)
 - [Dicas git](Dicas-GIT)
 - [Vídeo Aulas](Video-Aulas)
-- [CPU](CPU)
 - [Resumo Assembly](AssemblyZ1)
 - [Instruction Set](InstructionSet)
 - [Boot HD Externo VirtualBox (Mac OS)](Criando-VM-com-HD-Externo-bootável-no-VirtualBox-(Mac-OS))
