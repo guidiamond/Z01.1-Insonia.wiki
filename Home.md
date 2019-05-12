@@ -1,9 +1,10 @@
-![](https://github.com/Insper/Z01.1/blob/master/icon-elementos.png)
+# Notícias
+ 
+ - Novo material disponibilizado que descreve melhor o teste do projeto G [G CPU Testando](G-CPU-Testando)
+ - Entrega do projeto para próxima terça (30/4)
 
-> Desenvolvendo um computador do **ZERO!** 
 
-# Aulas 
-
+## Aulas 
 
 -------------
 
@@ -16,8 +17,7 @@
 
 - **Leitura Capítulo 4 - The Elements of Computing Systems**
     - https://docs.wixstatic.com/ugd/44046b_7ef1c00a714c46768f08c459a6cab45a.pdf
-
--**Leitura Capítulo 5 - The Elements of Computing Systems**
+- **Leitura Capítulo 5 - The Elements of Computing Systems**
     - https://docs.wixstatic.com/ugd/44046b_b2cad2eea33847869b86c541683551a7.pdf
 
 -------------

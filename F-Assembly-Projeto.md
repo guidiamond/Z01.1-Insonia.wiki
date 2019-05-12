@@ -114,7 +114,7 @@ Cada integrante do grupo irá receber duas notas: uma referente ao desenvolvimen
 | C        | - Configurou o travis para operar com o novo projeto.          |
 |          | - Todos os módulos sendo testados no Travis.                   |
 |          | - Todos os módulos passam nos testes.                          |
-|          | - Fez o programa que senha a letra do grupo no LCD             |
+|          | - Programa que desenha a letra do grupo no LCD             |
 |          |                                                                |
 | B        | - Escreve o nome do grupo no LCD                  |
 |           | (grava vídeo) |

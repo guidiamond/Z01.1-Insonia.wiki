@@ -5,10 +5,28 @@
 
 ## Projetos
 
+### Extra (individual)
+ - [Descrição](Extra-Processadores)
+
+### H - Assembler
+
+- [Softwares](H-Assembler-Prerequisitos)
+- [Laboratório 15](H-Assembler-Lab-1)
+    - [parte 1](H-Assembler-Lab-1-[parte-1])
+    - [parte 2](H-Assembler-Lab-1-[parte-2])
+    - [parte 3](H-Assembler-Lab-1-[parte-3])
+    - [parte 4](H-Assembler-Lab-1-[parte-4])
+    - [parte 5](H-Assembler-Lab-1-[parte-5])
+- [Projeto](H-Assembler-Projeto)
+    - [Dicas: SymbolTable](H-Assembler-Dicas-SymbolTable)
+    - [Dicas: Testando](H-Assembler-Testando)
+
 ### G - CPU
 - [Descrição](G-CPU)
 - [Laboratório 14](G-CPU-Lab-1.pdf)
 - [Projeto](G-CPU-Projeto)
+    - [Dicas teste](G-CPU-Testando)
+    - [Dicas conceito B/A](G-CPU-Dicas-Conceito-B-e-A)
 
 ### F - Assembly
 - [Descrição](F-Assembly)
