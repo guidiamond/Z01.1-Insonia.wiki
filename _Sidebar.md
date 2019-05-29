@@ -6,7 +6,21 @@
 ## Projetos
 
 ### Extra (individual)
- - [Descrição](Extra-Processadores)
+- [Descrição](Extra-Processadores)
+- [Softwares](H-Assembler-Prerequisitos)
+
+### J - VM Translator
+
+- [Laboratório 17](J-VMtranslator-Lab-2)
+    - [parte 2](J-VMtranslator-Lab-1)
+- [Solução Handout](handouts/J-VMTranslator.pdf)
+- [Projeto](J-VMtranslator-Projeto)
+
+### I - VM
+
+- [Projeto](I-VM-Projeto)
+- [Laboratório 16](I-VM-Lab-1)
+- [Solucao folinha](figs/I-VM/solucao.pdf)
 
 ### H - Assembler
 

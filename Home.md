@@ -1,7 +1,3 @@
-# Notícias
- 
- - Novo material disponibilizado que descreve melhor o teste do projeto G [G CPU Testando](G-CPU-Testando)
- - Entrega do projeto para próxima terça (30/4)
 
 
 ## Aulas 
